@@ -73,9 +73,9 @@ I used the last step of a Netflix-style recommender which was ranking titles by 
 
 | | Bubble Sort | Merge Sort |
 |---|---|---|
-| Best case | O(n) with early exit | O(n log n) |
-| Average and worst case | O(n²) | O(n log n) |
-| Extra memory | O(1) | O(n) |
+| Best case | O(N) with early exit | O(N log N) |
+| Average and worst case | O(N²) | O(N log N) |
+| Extra memory | O(1) | O(N) |
 | Stable | Yes | Yes |
 | Best for | Tiny or nearly sorted lists | Large lists |
 
